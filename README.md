@@ -1,6 +1,6 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name: Mir Mohammed Ghazi Abbas |  | **Reg. No.: 26010996 |  |
+| Name: Mir Mohammed Ghazi Abbas |  | Reg. No.: 26010996 |  |
 |---|---|---|---|
 | **Date:** | | **Batch / Section:** | |
 
