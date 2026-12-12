@@ -2,7 +2,7 @@
 
 | Name: Mir Mohammed Ghazi Abbas |  | Reg. No.: 26010996 |  |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| Date: 12/12/2026 | | Batch / Section: 19EE305 | |
 
 ---
 
